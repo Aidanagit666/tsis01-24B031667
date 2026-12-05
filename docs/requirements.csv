@@ -1,1 +1,47 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Show a short introduction and a clear language selector on the home section.,high,1
+FR-02,FR,,"Present KBTU, Information Systems, third year, study start year and previous schooling using approved public details.",high,1
+FR-03,FR,,Display at least eight selected learning areas with accurate descriptions and no grades.,high,1
+FR-04,FR,,"Present hobbies, extracurricular activities and teaching experience using approved facts.",high,1
+FR-05,FR,,"Present Smart Campus, AutoShop and other verified academic projects with accurate descriptions and safe project links where available.",high,1
+FR-06,FR,,Present future learning goals in frontend and AI development and plans for postgraduate study.,high,1
+FR-07,FR,,Provide a professional GitHub link and a short privacy statement.,high,1
+FR-08,FR,,"Switch all essential text, navigation, buttons, image descriptions and page metadata among Kazakh, Russian and English.",high,2
+FR-09,FR,,Update html lang and retain the current section when switching languages.,high,2
+FR-10,FR,,Provide keyboard-accessible section navigation and a responsive mobile menu if needed.,high,2
+FR-11,FR,,Display approved optimized photographs with appropriate alternative text.,medium,2
+FR-12,FR,,"Keep essential content readable when optional enhancements fail, and provide a safe fallback when language storage is unavailable.",high,2
+NFR-01,NFR,,"Responsive layout from 320 to 1920 CSS pixels, including 375 px without horizontal overflow.",high,2
+NFR-02,NFR,,"Accessibility: semantic landmarks, visible keyboard focus, meaningful alt text, reduced-motion support and WCAG AA contrast targets.",high,2
+NFR-03,NFR,,Usability: every required section reachable from navigation in at most two interactions; language selection in one interaction when visible.,medium,2
+NFR-04,NFR,,"Privacy: no grades, transcripts, private contact details or unnecessary identifiers in public content; publish only approved images and links.",high,1
+NFR-05,NFR,,"Security: HTTPS, no credentials in source, no unsafe insertion of visitor input, safe external links.",high,2
+NFR-06,NFR,,Performance: local optimized images; target total initial transfer below 1.5 MB and mobile Lighthouse performance >= 85.,medium,2
+NFR-07,NFR,,"Maintainability: semantic HTML, shared CSS, separate translation data, documented structure, no runtime package dependencies.",medium,1
+NFR-08,NFR,,Compatibility: test current Chromium and at least one additional browser where available; document untested browsers.,medium,3
+NFR-09,NFR,,"Internationalization: UTF-8, correct language metadata and complete Kazakh, Russian and English translations.",high,2
+NFR-10,NFR,,Dependability: retain readable default content if scripting fails; version source and tag the final release.,medium,3
+US-01,US,FR-01,"As a visitor, I want a clear introduction so I can understand the portfolio quickly.",high,1
+US-02,US,FR-02,"As an academic reviewer, I want education and selected subjects so I can understand the student’s background.",high,1
+US-03,US,FR-04,"As a visitor, I want to learn about interests and teaching experience without seeing private details.",high,1
+US-04,US,FR-05,"As a recruiter, I want to explore selected projects and future technical goals.",high,1
+US-05,US,FR-07,"As a visitor, I want a professional contact route and a clear privacy note.",high,1
+US-06,US,FR-08,"As a multilingual visitor, I want to switch language without losing my place.",high,2
+US-07,US,FR-10,"As a mobile or keyboard visitor, I want accessible navigation and readable content.",high,2
+US-08,US,FR-11,"As a visitor, I want reliable images and a page that remains useful if enhancements fail.",high,2
+AC-01,AC,US-01,"Given the home section, When the page loads, Then an introduction and the language selector are visible.",high,1
+AC-02,AC,US-01,"Given the navigation, When I select a main section, Then I reach the corresponding section.",high,1
+AC-03,AC,US-02,"Given Education, When I read it, Then university, major, year of study and approved previous schooling are shown.",high,1
+AC-04,AC,US-02,"Given Subjects, When I read it, Then eight selected learning areas have descriptions and no grades.",high,1
+AC-05,AC,US-03,"Given Activities, When I read it, Then basketball and detective fiction are presented.",high,1
+AC-06,AC,US-03,"Given Activities, When I read it, Then approved teaching experience is described without exposing student data.",high,1
+AC-07,AC,US-04,"Given Projects, When I open it, Then Smart Campus, AutoShop and other published projects have accurate summaries and any published links work.",high,1
+AC-08,AC,US-04,"Given Plans, When I read it, Then frontend and AI development appear as future learning goals rather than completed achievements, alongside plans for postgraduate study.",high,1
+AC-09,AC,US-05,"Given Contact, When I follow the GitHub link, Then it opens the approved public profile over HTTPS.",high,1
+AC-10,AC,US-05,"Given Privacy, When I read it, Then the site explains data handling and does not disclose private contact details or grades.",high,1
+AC-11,AC,US-06,"Given any main section, When I select each language, Then essential text and metadata change and html lang matches kk, ru or en.",high,2
+AC-12,AC,US-06,"Given a selected section and language, When I change language or revisit, Then the current section is preserved on switching and language preference is retained when storage is available.",high,2
+AC-13,AC,US-07,"Given a 375 px viewport, When I navigate the site, Then there is no horizontal scrolling and every section is reachable.",high,2
+AC-14,AC,US-07,"Given keyboard navigation, When I tab through controls, Then focus is visible and the controls operate without a mouse.",high,2
+AC-15,AC,US-08,"Given approved images, When the page loads, Then images render with meaningful alt text or empty alt for decorative images.",high,2
+AC-16,AC,US-08,"Given blocked storage or disabled JavaScript, When I open the site, Then default essential content remains readable without a fatal error.",high,2
