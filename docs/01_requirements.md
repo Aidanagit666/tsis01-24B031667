@@ -178,3 +178,7 @@ Iteration 2 — multilingual quality: translations, mobile, image optimization, 
 Iteration 3 — release: hosted verification, manual tester feedback, reflection, submission package and tagged release. Exit: submission checklist and MS Forms completed by the student.
 
 Teacher checkpoints: record actual feedback, changes and dates in `docs/08_checkpoints.md`. No approval is claimed at baseline. Update this baseline if scope changes after review.
+
+## Implementation scope update — 2026-12-06
+
+The original baseline is retained for traceability. V4 evolves the visual direction to a futuristic navy design with violet and turquoise accents. The functional scope, requirement IDs, acceptance criteria and planned quality targets are unchanged. See the design evolution in `03_design.md`. Student visual acceptance of V4 is reported; teacher approval is not recorded.

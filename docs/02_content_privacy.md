@@ -64,3 +64,11 @@ Public repository landing pages for Smart Campus, AutoShop and WEB-DEV were reac
 ## Publication acceptance
 
 Check the three language versions, navigation, alternative text, metadata and factual descriptions against this inventory. Record real results in T6. The portfolio contains no internal review notes, grades, student records or placeholder claims. This is a design constraint, not a claim that implementation has already passed inspection.
+
+## Implementation update — 2026-12-06
+
+V4 contains three selected local WebP portraits (`portrait.webp`, `about.webp`, `activities.webp`). They are treated as decorative illustrations in the HTML, with empty alt attributes and hidden decorative containers. The V4 archive contains no EXIF, XMP or ICC metadata in these images. Permission for public website and public Git repository distribution must still be explicitly confirmed before publication. Original photographs remain outside the repository.
+
+The implemented content includes eleven completed-learning cards (Programming I and II are combined), five current learning areas, five academic projects, teaching experience, hobbies and career aspirations. The author reported that all three language controls and project links work; final factual review, metadata checks and linked-repository privacy/security review remain separate release gates. All six GitHub links were updated to open in a new tab using `target="_blank"` and `rel="noopener noreferrer"`.
+
+The GitHub profile screenshot containing a personal email was excluded from the implementation evidence archive. Before publication, review the public profile and all evidence for private details; keep only approved materials. The initial permission and link-review notes above are historical, not final clearance.

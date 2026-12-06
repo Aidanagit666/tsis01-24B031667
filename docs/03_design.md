@@ -57,6 +57,7 @@ No third-party code components, fonts or icons planned. System fonts are provide
 ## Verification plan
 
 Map every acceptance criterion AC-01–AC-16 to executed tests in T6; additionally test 320/375 px layouts, keyboard controls, contrast, reduced motion, language key parity, blocked storage, disabled JS, safe links, asset transfer size and hosted HTTPS. Lighthouse performance >=85 and initial transfer below 1.5 MB are targets, not measured results. Teacher design checkpoint remains pending until actual feedback is received.
+
 ## Human Design Verification — 2026-12-06
 
 The student rendered and inspected the AI-generated UML diagrams using the PlantUML online editor and reviewed the sitemap using Mermaid.
@@ -86,3 +87,16 @@ Final consistency between the design and the implemented website will be verifie
 - [Sitemap](evidence/sitemap.png)
 - [Desktop Wireframe](evidence/desktop-wireframe.png)
 - [Mobile Wireframe](evidence/mobile-wireframe.png)
+
+## Design Evolution During Implementation — 2026-12-06
+
+The original sitemap, wireframes and UML are retained as pre-implementation artifacts. The student approved the V4 visual design after iterative local review. The static architecture, eight section IDs and three-language model remain unchanged.
+
+| Version | Observed issue or change | Evidence |
+|---|---|---|
+| V1 | Sparse content and repetitive cards | [Initial implementation](evidence/implementation-v1/) |
+| V2 | Expanded education, learning areas, achievements and five projects | [Second iteration](evidence/implementation-v2/) |
+| V3 | Revised hero typography, About Me, timeline and project illustrations; portrait still absent | [Third iteration](evidence/implementation-v3/) |
+| V4 | Added three local portraits while preserving the approved V3 layout; added project links and new-tab behavior | [Desktop](evidence/desktop/), [Mobile](evidence/mobile/) |
+
+The visual direction uses navy #101C2C, surface #192E44, ivory #F5F1EB, violet #B8A7FF and turquoise #83E5DF, with bold system typography, gradients, orbital decorations and translucent cards. These effects add visual complexity; responsive layout, contrast, reduced motion and transfer size remain quality checks. No new framework or backend was introduced. Browser screenshots support visual review, not a claim that all acceptance criteria passed.
