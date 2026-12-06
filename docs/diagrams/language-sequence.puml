@@ -1,0 +1,22 @@
+@startuml
+actor Visitor
+participant "Language button" as Button
+participant "Controller" as Controller
+participant "Translation dictionary" as Dictionary
+participant "DOM / metadata" as DOM
+database "localStorage" as Storage
+Visitor -> Button : select KK / RU / EN
+Button -> Controller : supported language
+Controller -> Dictionary : read matching keys
+Dictionary --> Controller : translated strings
+Controller -> DOM : update text, labels, title, html lang
+Controller -> DOM : preserve section and update active button
+Controller -> Storage : try save preference
+alt storage available
+ Storage --> Controller : saved
+else unavailable
+ Storage --> Controller : error
+ note right of Controller : continue without persistence
+end
+DOM --> Visitor : translated current section
+@enduml

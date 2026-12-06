@@ -1,0 +1,21 @@
+@startuml
+skinparam componentStyle rectangle
+actor Visitor
+node "Browser" {
+  component "Semantic HTML\nEnglish fallback" as HTML
+  component "CSS\nResponsive layout" as CSS
+  component "Interaction controller\nmain.js" as JS
+  component "KK/RU/EN dictionaries\ntranslations.js" as LANG
+  component "Approved local images" as IMG
+  database "Optional localStorage\nLanguage only" as Store
+}
+node "InfinityFree HTTPS host" as Host
+Visitor --> HTML
+HTML --> CSS
+HTML --> JS
+HTML --> IMG
+JS --> LANG
+JS --> Store : guarded access
+JS --> HTML : safe text and attributes
+Host --> HTML : static files
+@enduml
