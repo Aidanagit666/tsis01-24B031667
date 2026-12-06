@@ -76,3 +76,13 @@ The component diagram, language-switching sequence diagram, sitemap, and desktop
 - Desktop and mobile wireframes: reviewed as low-fidelity design prototypes.
 
 Final consistency between the design and the implemented website will be verified during implementation and testing.
+
+### Design verification evidence
+
+- [Original Use Case](evidence/use-case-before.png)
+- [Corrected Use Case](evidence/use-case-after.png)
+- [Component Diagram](evidence/component.png)
+- [Language Sequence Diagram](evidence/language-sequence.png)
+- [Sitemap](evidence/sitemap.png)
+- [Desktop Wireframe](evidence/desktop-wireframe.png)
+- [Mobile Wireframe](evidence/mobile-wireframe.png)
