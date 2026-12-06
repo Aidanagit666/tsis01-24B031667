@@ -17,3 +17,20 @@ Approved requirements, privacy scope, design sources, visual references, origina
 ## Human verification
 
 The student reviewed diagrams, selected the final appearance and content, manually tested language and navigation, corrected link behavior, ran Lighthouse and deployed the website. Review findings are grounded in those actions; the simulated storage test was executed by AI in Node, not by the student in Chrome. Full conversation evidence belongs in `ai/exchange-*.md`; this table is not a substitute for exact prompts and complete responses.
+
+## Supplemental Gemini review (6 December 2026)
+
+Six post-implementation exchanges are recorded in `ai/`. Planning and implementation are retrospective assessments, not original generation evidence. Gemini could not inspect the repository or run the live site. The exact Gemini model was not recorded.
+
+| ID | Suggestion | Decision | Reason | Evidence |
+| --- | --- | --- | --- | --- |
+| G-01 | Validate translation dictionary key parity | Accepted as verification | Existing simulation reports parity; no new CI guard implemented | `docs/evidence/testing/storage-simulation.txt`, exchange 05 |
+| G-02 | Preserve static English fallback and guarded storage | Accepted | Existing code and test evidence support this approach | exchange 02–04, `src/js/main.js` |
+| G-03 | Preserve zero-dependency static architecture | Accepted | Avoid unnecessary runtime and build complexity | exchange 05–06, `src/` |
+| G-04 | Attribute the hosted Best Practices decrease to InfinityFree | Corrected | Redirect observed; exact cause of score decrease not verified | exchange 06, `docs/evidence/testing/lighthouse-hosted.png` |
+| G-05 | Introduce a bundler/minifier | Rejected | Unnecessary for this scope; risks build drift | exchange 05 |
+| G-06 | Refactor CSS and DOM guards; polish Kazakh wrapping | Deferred | Avoid untested last-minute changes to V4; known limitation remains | exchange 04–06 |
+
+Gemini's final verdict was conditional GO, not unconditional approval or academic grading. The original planning baseline and V1–V4 evidence remain separate from these retrospective exchanges. Original generation prompt and first usable output should be retained separately if recovered.
+
+Test count clarification: the archived `docs/tests.csv` contains 22 data rows; the final Gemini review prompt reported 21. Original prompt and response are retained unchanged.
