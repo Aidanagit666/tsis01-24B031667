@@ -1,0 +1,23 @@
+Offline Chromium 144.0.7559.96; original HTML loaded via set_content with stylesheet and image bytes inlined, original JS executed in original order after markup. No live navigation, network transfer, external link or hosting claims. Reduced motion enabled for viewport checks. Storage denied explicitly by test harness.
+PASS Storage-denied initial fallback: en
+PASS Viewport 320, kk: {"lang": "kk", "width": 320, "scroll": 320, "title": "Айдана Базарбаева — Портфолио", "description": "Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 320, ru: {"lang": "ru", "width": 320, "scroll": 320, "title": "Айдана Базарбаева — Портфолио", "description": "Учебное портфолио Айданы Базарбаевой, студентки информационных систем.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 320, en: {"lang": "en", "width": 320, "scroll": 320, "title": "Aidana Bazarbayeva — Portfolio", "description": "Academic portfolio of Aidana Bazarbayeva, Information Systems student.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 375, kk: {"lang": "kk", "width": 375, "scroll": 375, "title": "Айдана Базарбаева — Портфолио", "description": "Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 375, ru: {"lang": "ru", "width": 375, "scroll": 375, "title": "Айдана Базарбаева — Портфолио", "description": "Учебное портфолио Айданы Базарбаевой, студентки информационных систем.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 375, en: {"lang": "en", "width": 375, "scroll": 375, "title": "Aidana Bazarbayeva — Portfolio", "description": "Academic portfolio of Aidana Bazarbayeva, Information Systems student.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 768, kk: {"lang": "kk", "width": 768, "scroll": 768, "title": "Айдана Базарбаева — Портфолио", "description": "Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 768, ru: {"lang": "ru", "width": 768, "scroll": 768, "title": "Айдана Базарбаева — Портфолио", "description": "Учебное портфолио Айданы Базарбаевой, студентки информационных систем.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 768, en: {"lang": "en", "width": 768, "scroll": 768, "title": "Aidana Bazarbayeva — Portfolio", "description": "Academic portfolio of Aidana Bazarbayeva, Information Systems student.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1440, kk: {"lang": "kk", "width": 1440, "scroll": 1440, "title": "Айдана Базарбаева — Портфолио", "description": "Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1440, ru: {"lang": "ru", "width": 1440, "scroll": 1440, "title": "Айдана Базарбаева — Портфолио", "description": "Учебное портфолио Айданы Базарбаевой, студентки информационных систем.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1440, en: {"lang": "en", "width": 1440, "scroll": 1440, "title": "Aidana Bazarbayeva — Portfolio", "description": "Academic portfolio of Aidana Bazarbayeva, Information Systems student.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1920, kk: {"lang": "kk", "width": 1920, "scroll": 1920, "title": "Айдана Базарбаева — Портфолио", "description": "Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1920, ru: {"lang": "ru", "width": 1920, "scroll": 1920, "title": "Айдана Базарбаева — Портфолио", "description": "Учебное портфолио Айданы Базарбаевой, студентки информационных систем.", "missing": [], "alts": 0, "labels": 0}
+PASS Viewport 1920, en: {"lang": "en", "width": 1920, "scroll": 1920, "title": "Aidana Bazarbayeva — Portfolio", "description": "Academic portfolio of Aidana Bazarbayeva, Information Systems student.", "missing": [], "alts": 0, "labels": 0}
+PASS Mobile menu opens: true
+PASS Escape closes and restores focus: false
+PASS Images decode: [913, 1179, 916]
+PASS Reduced motion preference: Browser reduced-motion emulation; JS conditional checked in source
+PASS No uncaught page errors: []
+PASS JS disabled baseline: English heading and navigation visible

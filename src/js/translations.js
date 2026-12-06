@@ -128,7 +128,10 @@ window.PORTFOLIO_TRANSLATIONS = {
     "githubProject2": "GitHub: AutoShop",
     "githubProject3": "GitHub: Web Development",
     "githubProject4": "GitHub: Snake",
-    "githubProject5": "GitHub: PhoneBook"
+    "githubProject5": "GitHub: PhoneBook",
+    "portraitAlt": "Portfolio portrait",
+    "aboutAlt": "Photograph accompanying the personal introduction",
+    "activitiesAlt": "Photograph accompanying the activities and teaching section"
   },
   "ru": {
     "brand": "AB / ПОРТФОЛИО",
@@ -258,7 +261,10 @@ window.PORTFOLIO_TRANSLATIONS = {
     "githubProject2": "GitHub: AutoShop",
     "githubProject3": "GitHub: Web Development",
     "githubProject4": "GitHub: Snake",
-    "githubProject5": "GitHub: PhoneBook"
+    "githubProject5": "GitHub: PhoneBook",
+    "portraitAlt": "Портрет для портфолио",
+    "aboutAlt": "Фотография к разделу «О себе»",
+    "activitiesAlt": "Фотография к разделу деятельности и преподавания"
   },
   "kk": {
     "brand": "AB / ПОРТФОЛИО",
@@ -388,6 +394,9 @@ window.PORTFOLIO_TRANSLATIONS = {
     "githubProject2": "GitHub: AutoShop",
     "githubProject3": "GitHub: Web Development",
     "githubProject4": "GitHub: Snake",
-    "githubProject5": "GitHub: PhoneBook"
+    "githubProject5": "GitHub: PhoneBook",
+    "portraitAlt": "Портфолиоға арналған портрет",
+    "aboutAlt": "Өзім туралы бөліміндегі фотосурет",
+    "activitiesAlt": "Қызмет және оқыту бөліміндегі фотосурет"
   }
 };

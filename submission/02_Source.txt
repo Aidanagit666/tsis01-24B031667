@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Aidanagit666/tsis01-24B031667
+Vibe-coding platform: ChatGPT
+Vibe project URL: https://chatgpt.com/share/6b158263-7bb8-83ed-9148-2a3048023beb
+Supplemental AI review: Google Gemini
+First usable output: docs/evidence/first-usable-output.zip

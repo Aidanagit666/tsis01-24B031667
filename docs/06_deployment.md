@@ -10,7 +10,7 @@ https://aidana-portfolio.infinityfree.me/
 
 ## Release tag
 
-Planned `v1.0`; not yet created at the time of this record. Website implementation commit: `145d84e`.
+Release target: `v1.0`. Create and push this tag only after the updated source and submission files are committed. Website implementation commit: `145d84e`.
 
 ## Launch date
 
@@ -30,4 +30,8 @@ Student reported 8/8 PASS: three languages, photos, five project links, mobile 3
 
 ## Hosting limitations
 
-Lighthouse observed a query-parameter redirect (`i=1` to `i=2`); exact cause not verified. A free host may impose availability and resource limits. The Kazakh About heading wraps mid-word at the observed viewport. The original default `index2.html` was still present in the directory screenshot; the actual index.html loaded correctly. Final tag and source-to-host consistency must be checked before submission.
+Lighthouse observed a query-parameter redirect (`i=1` to `i=2`); exact cause not verified. A free host may impose availability and resource limits. The previously hosted V4 screenshot shows a Kazakh About heading wrapping mid-word. The updated candidate gives that heading more space; hosted confirmation remains required. The original default `index2.html` was still present in the directory screenshot; the actual index.html loaded correctly. Final tag and source-to-host consistency must be checked before submission.
+
+## Release-candidate upload
+
+Following the additional offline quality checks, upload the updated index.html, css/style.css, js/main.js and js/translations.js (or replace the complete static src bundle) to htdocs. Existing hosted evidence refers to the pre-correction V4; repeat the three-language and 375 px checks before tagging.

@@ -14,6 +14,10 @@
       const value = dictionaries[lang][node.dataset.i18n];
       if (typeof value === 'string') node.textContent = value;
     });
+    document.querySelectorAll('[data-i18n-alt]').forEach(node => {
+      const value = dictionaries[lang][node.dataset.i18nAlt];
+      if (typeof value === 'string') node.alt = value;
+    });
     root.lang = lang;
     document.title = dictionaries[lang].pageTitle;
     document.querySelector('meta[name="description"]').content = dictionaries[lang].metaDescription;

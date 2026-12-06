@@ -31,6 +31,19 @@ Six post-implementation exchanges are recorded in `ai/`. Planning and implementa
 | G-05 | Introduce a bundler/minifier | Rejected | Unnecessary for this scope; risks build drift | exchange 05 |
 | G-06 | Refactor CSS and DOM guards; polish Kazakh wrapping | Deferred | Avoid untested last-minute changes to V4; known limitation remains | exchange 04–06 |
 
-Gemini's final verdict was conditional GO, not unconditional approval or academic grading. The original planning baseline and V1–V4 evidence remain separate from these retrospective exchanges. Original generation prompt and first usable output should be retained separately if recovered.
+Gemini's final verdict was conditional GO, not unconditional approval or academic grading. The original planning baseline and V1–V4 evidence remain separate from these retrospective exchanges. The first usable output is retained; the author supplied a project share URL. The exact full original prompt is not independently recovered.
 
-Test count clarification: the archived `docs/tests.csv` contains 22 data rows; the final Gemini review prompt reported 21. Original prompt and response are retained unchanged.
+Test count clarification: the earlier `docs/tests.csv` contained 22 data rows; the final Gemini review prompt reported 21. Original prompt and response are retained unchanged.
+
+## Direct source review and release corrections (ChatGPT, 6 December 2026)
+
+Unlike the six supplemental Gemini exchanges, this review inspected actual source files and executed them in an offline Chromium DOM harness. Context: requirements.csv, HTML, CSS, controller, translation dictionary, existing test evidence and official guide. The review identified reproducible overflow and untranslated empty image alternatives; targeted corrections were applied and the same test harness rerun.
+
+| ID | Suggestion | Decision | Reason | Evidence |
+|---|---|---|---|---|
+| R-06 | Contain decorative timeline glow without clipping the external timeline marker | Accepted | Reproduced document overflow at 320, 375 and 768 px; after fix all tested widths fit | src/css/style.css; TC-23; offline-browser-check.txt |
+| R-07 | Add localized image alternative descriptions | Accepted | Strengthens FR-08 and AC-15 while preserving visual design | src/index.html; src/js/main.js; src/js/translations.js; TC-24 |
+| R-08 | Give long Kazakh About heading more room | Accepted | Targeted layout adjustment instead of redesign; width regression checked | src/css/style.css; TC-23 |
+| R-09 | Treat offline browser result as equivalent to hosted verification | Rejected | Inlined assets and mocked storage do not verify hosting or network | TC-23–27; deployment follow-up |
+
+The student must verify the updated hosted files and accept the corrections before submission. No new teacher approval or independent human review of the patched candidate is claimed.

@@ -1,0 +1,1 @@
+Attempted additional local browser verification on the supplied source snapshot using Playwright and Chromium 144.0.7559.96. Navigation to the local server and intercepted test origin was blocked by the execution environment (ERR_BLOCKED_BY_ADMINISTRATOR). No additional browser PASS results are claimed. Existing manual, static and simulated evidence is unchanged.

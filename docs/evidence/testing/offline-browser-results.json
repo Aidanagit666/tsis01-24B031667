@@ -1,0 +1,112 @@
+[
+  [
+    "Storage-denied initial fallback",
+    true,
+    "en"
+  ],
+  [
+    "Viewport 320, kk",
+    true,
+    "{\"lang\": \"kk\", \"width\": 320, \"scroll\": 320, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 320, ru",
+    true,
+    "{\"lang\": \"ru\", \"width\": 320, \"scroll\": 320, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Учебное портфолио Айданы Базарбаевой, студентки информационных систем.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 320, en",
+    true,
+    "{\"lang\": \"en\", \"width\": 320, \"scroll\": 320, \"title\": \"Aidana Bazarbayeva — Portfolio\", \"description\": \"Academic portfolio of Aidana Bazarbayeva, Information Systems student.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 375, kk",
+    true,
+    "{\"lang\": \"kk\", \"width\": 375, \"scroll\": 375, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 375, ru",
+    true,
+    "{\"lang\": \"ru\", \"width\": 375, \"scroll\": 375, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Учебное портфолио Айданы Базарбаевой, студентки информационных систем.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 375, en",
+    true,
+    "{\"lang\": \"en\", \"width\": 375, \"scroll\": 375, \"title\": \"Aidana Bazarbayeva — Portfolio\", \"description\": \"Academic portfolio of Aidana Bazarbayeva, Information Systems student.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 768, kk",
+    true,
+    "{\"lang\": \"kk\", \"width\": 768, \"scroll\": 768, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 768, ru",
+    true,
+    "{\"lang\": \"ru\", \"width\": 768, \"scroll\": 768, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Учебное портфолио Айданы Базарбаевой, студентки информационных систем.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 768, en",
+    true,
+    "{\"lang\": \"en\", \"width\": 768, \"scroll\": 768, \"title\": \"Aidana Bazarbayeva — Portfolio\", \"description\": \"Academic portfolio of Aidana Bazarbayeva, Information Systems student.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1440, kk",
+    true,
+    "{\"lang\": \"kk\", \"width\": 1440, \"scroll\": 1440, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1440, ru",
+    true,
+    "{\"lang\": \"ru\", \"width\": 1440, \"scroll\": 1440, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Учебное портфолио Айданы Базарбаевой, студентки информационных систем.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1440, en",
+    true,
+    "{\"lang\": \"en\", \"width\": 1440, \"scroll\": 1440, \"title\": \"Aidana Bazarbayeva — Portfolio\", \"description\": \"Academic portfolio of Aidana Bazarbayeva, Information Systems student.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1920, kk",
+    true,
+    "{\"lang\": \"kk\", \"width\": 1920, \"scroll\": 1920, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Ақпараттық жүйелер студенті Айдана Базарбаеваның оқу портфолиосы.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1920, ru",
+    true,
+    "{\"lang\": \"ru\", \"width\": 1920, \"scroll\": 1920, \"title\": \"Айдана Базарбаева — Портфолио\", \"description\": \"Учебное портфолио Айданы Базарбаевой, студентки информационных систем.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Viewport 1920, en",
+    true,
+    "{\"lang\": \"en\", \"width\": 1920, \"scroll\": 1920, \"title\": \"Aidana Bazarbayeva — Portfolio\", \"description\": \"Academic portfolio of Aidana Bazarbayeva, Information Systems student.\", \"missing\": [], \"alts\": 0, \"labels\": 0}"
+  ],
+  [
+    "Mobile menu opens",
+    true,
+    "true"
+  ],
+  [
+    "Escape closes and restores focus",
+    true,
+    "false"
+  ],
+  [
+    "Images decode",
+    true,
+    "[913, 1179, 916]"
+  ],
+  [
+    "Reduced motion preference",
+    true,
+    "Browser reduced-motion emulation; JS conditional checked in source"
+  ],
+  [
+    "No uncaught page errors",
+    true,
+    "[]"
+  ],
+  [
+    "JS disabled baseline",
+    true,
+    "English heading and navigation visible"
+  ]
+]

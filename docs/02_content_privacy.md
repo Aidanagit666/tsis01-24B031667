@@ -16,8 +16,8 @@ The following original content inventory covers Kazakh, Russian and English. The
 | C06 / plans | Develop frontend and AI development skills; pursue a master's degree. | Развиваться во frontend-разработке и ИИ; продолжить обучение в магистратуре. | Frontend әзірлеу және жасанды интеллект бағыттарында даму; магистратурада оқу. | Student aspirations |
 | C07 / contact | Professional GitHub profile. | Профессиональный профиль GitHub. | Кәсіби GitHub профилі. | Student |
 | C08 / privacy | No visitor accounts, analytics or server-side contact forms are planned. Language preference may be saved locally. Hosting provider may process technical access logs. | Не предусмотрены аккаунты посетителей, аналитика и серверные формы. Выбор языка может сохраняться локально. Хостинг может обрабатывать технические журналы доступа. | Келуші аккаунттары, аналитика және серверлік байланыс формалары жоспарланбаған. Тіл таңдауы жергілікті сақталуы мүмкін. Хостинг техникалық кіру журналдарын өңдеуі мүмкін. | Project design; verify against final implementation |
-| C09 / photographs | Selected personal portraits from eight supplied photographs. | Избранные портреты из восьми личных фотографий. | Сегіз жеке фотосуреттің ішінен таңдалған портреттер. | Author’s sister; verbal permission reported by author |
-| C10 / interface | Navigation, buttons, accessibility labels, alt text and metadata to be translated in all three languages. | Навигация, кнопки, доступные подписи, альтернативный текст и метаданные на трёх языках. | Навигация, батырмалар, қолжетімділік белгілері, балама мәтін және метадеректер үш тілде. | Original project text, AI-assisted; pending implementation |
+| C09 / photographs | Selected personal portraits from eight supplied photographs. | Избранные портреты из восьми личных фотографий. | Сегіз жеке фотосуреттің ішінен таңдалған портреттер. | Personal collection; photographer attribution not individually documented |
+| C10 / interface | Navigation, buttons, accessibility labels, alt text and metadata to be translated in all three languages. | Навигация, кнопки, доступные подписи, альтернативный текст и метаданные на трёх языках. | Навигация, батырмалар, қолжетімділік белгілері, балама мәтін және метадеректер үш тілде. | Original project text, AI-assisted; implemented and checked in offline Chromium |
 
 ## Public / private / omitted
 
@@ -36,17 +36,17 @@ The following original content inventory covers Kazakh, Russian and English. The
 
 ## Permissions
 
-The author reports that her sister took all eight supplied photographs and verbally permits their use. The author also consents to publication. Permission is recorded as reported, not as a written license or transfer of copyright. Use selected portraits for the portfolio; retain originals privately, remove metadata and interface overlays, and exclude the gallery image containing third-party artwork unless separate rights are established. No copied reference-site graphics, text or layouts will be used. Team-project screenshots and code are not redistributed; descriptions are original and contributions are attributed. Before public repository distribution of photo derivatives, ensure the permission covers that distribution as well. No other person's permission is claimed.
+Personal photographs from the student's own collection, originally taken for personal and professional use. Selected by the student for inclusion in the academic portfolio. No separate copyright license or transfer is asserted. Use selected portraits for the portfolio; retain originals privately, remove metadata and interface overlays, and exclude the gallery image containing third-party artwork unless separate rights are established. No copied reference-site graphics, text or layouts will be used. Team-project screenshots and code are not redistributed; descriptions are original and contributions are attributed. No separate photographer permission is claimed.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
 | Risk | Likelihood / impact | Mitigation | Residual / status |
 |---|---|---|---|
-| Oversharing | Medium / High | Minimize identity details; review public profile and photos; omit learner information and private contact details. | Pending pre-release review |
-| Copyright | Medium / High | Record the reported photographer permission; omit third-party artwork; use system fonts and original CSS; do not redistribute team assets. | Asset preparation and final review required |
-| False claims | Medium / High | Student checks every biography and project statement; distinguish team work and current learning from completed achievements. | Pending verification |
-| Bias and translation | Medium / Medium | Review kk/ru/en text for meaning, accuracy and respectful terminology; avoid stereotypes. | Pending human language review |
-| Account security | Medium / High | Use unique passwords and MFA where available; review repository history and links for secrets; no credentials in evidence. | Pending security checks |
+| Oversharing | Medium / High | Minimize identity details; review public profile and photos; omit learner information and private contact details. | Visible site reviewed; history and external profiles outside scan scope |
+| Copyright | Medium / High | Record the student-reported provenance; omit third-party artwork; use system fonts and original CSS; do not redistribute team assets. | Selected WebP derivatives shipped; provenance recorded |
+| False claims | Medium / High | Student checks every biography and project statement; distinguish team work and current learning from completed achievements. | Student supplied facts and reviewed site; external claims not independently certified |
+| Bias and translation | Medium / Medium | Review kk/ru/en text for meaning, accuracy and respectful terminology; avoid stereotypes. | Student reported all three languages working; localized strings and metadata checked offline |
+| Account security | Medium / High | Use unique passwords and MFA where available; review repository history and links for secrets; no credentials in evidence. | Common credential-pattern scan of shipped source completed; account settings and Git history outside scope |
 
 ## Contact method
 
@@ -59,7 +59,7 @@ Verify project links and code for secrets, verify final asset permissions and me
 
 ## Link review — 5 December 2026
 
-Public repository landing pages for Smart Campus, AutoShop and WEB-DEV were reachable during the AI-assisted review. AutoShop describes an Angular and Django REST shop with catalog, cart and orders. This is an availability check only, not a source-code or history security audit. The PhoneBook lab_10 path could not be retrieved by the review tool; its availability and content remain unverified. Snake is described from the author’s coursework account. The separate team Web Development repository is not identified; use a coursework description rather than an invented URL. Keep direct project links off the site until their public content and history have been checked for credentials and private data. No external project code is reused.
+Public repository landing pages for Smart Campus, AutoShop and WEB-DEV were reachable during the AI-assisted review. AutoShop describes an Angular and Django REST shop with catalog, cart and orders. This is an availability check only, not a source-code or history security audit. The PhoneBook lab_10 path could not be retrieved by the review tool; the author later reported that all five project links work; external repository content was not audited. Snake is described from the author’s coursework account. The separate team Web Development repository is not identified; use a coursework description rather than an invented URL. Keep direct project links off the site until their public content and history have been checked for credentials and private data. No external project code is reused.
 
 ## Publication acceptance
 
@@ -67,8 +67,8 @@ Check the three language versions, navigation, alternative text, metadata and fa
 
 ## Implementation update — 2026-12-06
 
-V4 contains three selected local WebP portraits (`portrait.webp`, `about.webp`, `activities.webp`). They are treated as decorative illustrations in the HTML, with empty alt attributes and hidden decorative containers. The V4 archive contains no EXIF, XMP or ICC metadata in these images. Permission for public website and public Git repository distribution must still be explicitly confirmed before publication. Original photographs remain outside the repository.
+V4 contains three selected local WebP portraits (`portrait.webp`, `about.webp`, `activities.webp`). They are treated as decorative illustrations in the HTML, with empty alt attributes and hidden decorative containers. The V4 archive contains no EXIF, XMP or ICC metadata in these images. The student selected these photographs for the portfolio; individual photographer attribution and any separate copyright license are not documented. Original photographs remain outside the repository.
 
-The implemented content includes eleven completed-learning cards (Programming I and II are combined), five current learning areas, five academic projects, teaching experience, hobbies and career aspirations. The author reported that all three language controls and project links work; final factual review, metadata checks and linked-repository privacy/security review remain separate release gates. All six GitHub links were updated to open in a new tab using `target="_blank"` and `rel="noopener noreferrer"`.
+The implemented content includes eleven completed-learning cards (Programming I and II are combined), five current learning areas, five academic projects, teaching experience, hobbies and career aspirations. The author reported that all three language controls and project links work; metadata and dictionary coverage were subsequently checked in offline Chromium; external repository content remains outside the scan scope. All six GitHub links were updated to open in a new tab using `target="_blank"` and `rel="noopener noreferrer"`.
 
-The GitHub profile screenshot containing a personal email was excluded from the implementation evidence archive. Before publication, review the public profile and all evidence for private details; keep only approved materials. The initial permission and link-review notes above are historical, not final clearance.
+The GitHub profile screenshot containing a personal email was excluded from the implementation evidence archive. Before publication, review the public profile and all evidence for private details; keep only approved materials. The link-review notes above are historical, not a complete security audit.

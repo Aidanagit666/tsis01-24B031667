@@ -56,7 +56,7 @@ No third-party code components, fonts or icons planned. System fonts are provide
 
 ## Verification plan
 
-Map every acceptance criterion AC-01–AC-16 to executed tests in T6; additionally test 320/375 px layouts, keyboard controls, contrast, reduced motion, language key parity, blocked storage, disabled JS, safe links, asset transfer size and hosted HTTPS. Lighthouse performance >=85 and initial transfer below 1.5 MB are targets, not measured results. Teacher design checkpoint remains pending until actual feedback is received.
+Map every acceptance criterion AC-01–AC-16 to executed tests in T6; additionally test 320/375 px layouts, keyboard controls, contrast, reduced motion, language key parity, blocked storage, disabled JS, safe links, asset transfer size and hosted HTTPS. The observed local and hosted Lighthouse performance scores are both 99; actual initial network transfer is not measured. Teacher feedback is not documented.
 
 ## Human Design Verification — 2026-12-06
 
@@ -76,7 +76,7 @@ The component diagram, language-switching sequence diagram, sitemap, and desktop
 - Sitemap: retained.
 - Desktop and mobile wireframes: reviewed as low-fidelity design prototypes.
 
-Final consistency between the design and the implemented website will be verified during implementation and testing.
+The V4 implementation and the subsequent scoped browser checks are documented in T6.
 
 ### Design verification evidence
 

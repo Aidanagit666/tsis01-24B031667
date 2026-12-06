@@ -3,16 +3,16 @@
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
 | Biography and academic facts | Student-provided information | Student | Author-provided facts; public scope defined in T2 |
-| Original wording and planned translation | Student and ChatGPT-assisted drafting | Project author, subject to applicable terms | Original wording; final language review in T6 |
+| Original wording and translation | Student and ChatGPT-assisted drafting | Project author, subject to applicable terms | Original wording; final language review in T6 |
 | Personal portraits: `src/assets/images/portrait.webp`, `about.webp`, `activities.webp` | Author’s personal collection | Photographer attribution not individually documented | Personal photographs from the student's own collection, originally taken for personal and professional use. Selected by the student for inclusion in the academic portfolio. |
 | Reference designs | User-supplied design screenshots | Respective original designers | Inspiration only; no assets reused |
 | System fonts | Visitor operating system | Respective font owners | System-provided; no font files redistributed |
-| HTML, CSS, JS and original inline SVG project illustrations | Original project implementation | Project author | Original AI-assisted implementation; no external runtime dependencies intended; final audit pending |
-| Smart Campus | https://github.com/Aidanagit666/smart-campus | Respective contributors | Link only; license and public safety review pending |
-| AutoShop | https://github.com/adjansxzd/bis-autoshop | Respective contributors | Link only; license and public safety review pending |
-| PP2 coursework | https://github.com/Aidanagit666/all_labs_pp2 | Respective contributors | Link only; license and public safety review pending |
-| PhoneBook | https://github.com/Aidanagit666/all_labs_pp2/tree/main/lab_10 | Respective contributors | Link only; license and public safety review pending |
-| Web Development coursework | https://github.com/Aidanagit666/WEB-DEV | Respective contributors | Coursework reference only; no separate team-project URL published |
+| HTML, CSS, JS and original inline SVG project illustrations | Original project implementation | Project author | Original AI-assisted implementation; no external runtime dependencies in shipped source; scoped static scan recorded |
+| Smart Campus | https://github.com/Aidanagit666/smart-campus | Respective contributors | Link only; no redistribution of repository content or license claim |
+| AutoShop | https://github.com/adjansxzd/bis-autoshop | Respective contributors | Link only; no redistribution of repository content or license claim |
+| PP2 coursework | https://github.com/Aidanagit666/all_labs_pp2 | Respective contributors | Link only; no redistribution of repository content or license claim |
+| PhoneBook | https://github.com/Aidanagit666/all_labs_pp2/tree/main/lab_10 | Respective contributors | Link only; no redistribution of repository content or license claim |
+| Web Development coursework | https://github.com/Aidanagit666/WEB-DEV | Respective contributors | Link only; coursework repository, no separate team-project URL asserted |
 
 Third-party artwork visible in one gallery photograph is excluded from the release unless separately cleared. Photo preparation is limited to interface-overlay removal, cropping if needed, optimization and metadata stripping; no change to the subject’s appearance.
 

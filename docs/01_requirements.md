@@ -1,6 +1,6 @@
 # Requirements baseline — TSIS #01
 
-Baseline draft: 5 December 2026. Prepared before website implementation; student review and teacher approval are pending. Project: original trilingual personal portfolio. The author is a third-year Information Systems student at KBTU (study start: 2024).
+Baseline draft: 5 December 2026. Prepared before website implementation; the student subsequently selected the V4 design; teacher feedback is not documented. Project: original trilingual personal portfolio. The author is a third-year Information Systems student at KBTU (study start: 2024).
 
 ## Target audience
 
@@ -154,7 +154,7 @@ As a visitor, I want reliable images and a page that remains useful if enhanceme
 
 ## Backlog and iterations
 
-Priority: Must / Should / Could. Dates and outcomes are planned, not recorded as completed.
+Priority: Must / Should / Could. This table preserves the original plan. Actual iteration outcomes are recorded below.
 
 | ID | Work item | Requirement | Priority | Iteration |
 |---|---|---|---|---|
@@ -182,3 +182,7 @@ Teacher checkpoints: record actual feedback, changes and dates in `docs/08_check
 ## Implementation scope update — 2026-12-06
 
 The original baseline is retained for traceability. V4 evolves the visual direction to a futuristic navy design with violet and turquoise accents. The functional scope, requirement IDs, acceptance criteria and planned quality targets are unchanged. See the design evolution in `03_design.md`. Student visual acceptance of V4 is reported; teacher approval is not recorded.
+
+## Iteration outcomes — 6 December 2026
+
+Iteration 1 produced the requirements, privacy baseline, diagrams and initial prototype. Iteration 2 produced the V4 localized site, manual tests and AI review. Iteration 3 produced HTTPS deployment, independent visitor feedback, reports and additional release checks; the student must still tag and submit the final commit.

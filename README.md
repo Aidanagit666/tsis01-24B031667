@@ -6,8 +6,9 @@ Information Systems, third year, KBTU. Required administrative details are recor
 
 ## Links
 
-- Repository: current course repository.
-- Hosted website and AI project URL: pending confirmation for final submission.
+- Repository: https://github.com/Aidanagit666/tsis01-24B031667
+- Hosted website: https://aidana-portfolio.infinityfree.me/
+- Vibe coding: ChatGPT; Gemini supplemental review. Platform: https://chatgpt.com/. Project share URL: https://chatgpt.com/share/6b158263-7bb8-83ed-9148-2a3048023beb
 - Planned release: `v1.0` (not yet tagged).
 
 ## Scope
@@ -40,6 +41,6 @@ Open `http://localhost:8000`. Stop the server with Ctrl+C. The local HTTP addres
 
 ## Verification status
 
-V4 visual review and language switching were reported successful by the student. Project links were reported working. Exact 375 CSS pixel overflow, keyboard navigation, fallback behavior, security, performance and hosted checks are not yet fully verified. See `docs/tests.csv` and `docs/04_testing.md` for executed results when recorded. Public photo distribution permission must be confirmed before release.
+V4 is deployed. Student reported 8/8 hosted manual checks; independent visitor reported no critical issues. Local and hosted Lighthouse performance both 99. See `docs/tests.csv` and `docs/04_testing.md` for scoped results, including the corrected offline browser candidate. Upload the updated src files before tagging. Photo provenance is documented in LICENSES.md.
 
 Never commit passwords, tokens, private data or unauthorized images.

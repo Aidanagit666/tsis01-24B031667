@@ -1,17 +1,23 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031667",
+  "full_name": "Aidana Bazarbayeva",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://aidana-portfolio.infinityfree.me/",
+  "repo_url": "https://github.com/Aidanagit666/tsis01-24B031667",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "ChatGPT (implementation); Google Gemini (supplemental review)",
+  "vibe_project_url": "https://chatgpt.com/share/6b158263-7bb8-83ed-9148-2a3048023beb",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Updated CSS and localized image alternatives passed offline Chromium checks; hosted re-verification is required before tagging.",
+    "InfinityFree redirect observed; cause of hosted Best Practices score reduction not isolated.",
+    "Full repository history and linked-project security audit, exact initial network transfer, broader browser coverage and full accessibility conformance remain outside the verified scope.",
+    "Original exact full generation prompt not independently recovered; Gemini planning and implementation reviews are retrospective.",
+    "Teacher feedback not documented; no approval claimed."
+  ]
 }

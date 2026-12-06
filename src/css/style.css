@@ -25,3 +25,8 @@ body{background:radial-gradient(ellipse at 12% 4%,#49266b80,transparent 32%),rad
 .project-link { display:inline-flex; align-items:center; gap:.5rem; margin-top:1rem; color:#83E5DF; font-weight:650; text-decoration:underline; text-underline-offset:.25em; max-width:100%; overflow-wrap:anywhere; }
 .project-link:hover { color:#F5F1EB; }
 .project-link:focus-visible { outline:2px solid #B8A7FF; outline-offset:4px; }
+
+/* Release quality fix: keep the timeline glow inside its card while preserving the external timeline marker. */
+.timeline .glass::after{right:0;top:0;max-width:100%;max-height:100%}
+/* Allow the long Kazakh About heading to use the full text column on large screens. */
+@media(min-width:1001px){html[lang="kk"] .about-panel{grid-template-columns:minmax(0,.85fr) minmax(0,2.15fr)}html[lang="kk"] .about-panel>div:nth-child(2),html[lang="kk"] .about-panel>div:last-child{grid-column:2}html[lang="kk"] .about-photo{grid-row:1 / span 2;align-self:stretch;aspect-ratio:auto}}

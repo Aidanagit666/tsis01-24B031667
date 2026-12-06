@@ -1,0 +1,22 @@
+Direct source review of supplied final snapshot, 2026-12-06. Scope: src only; no Git history, linked repository contents, hosting headers or network traffic.
+PASS Three language controls
+PASS Eight section markers
+PASS Translation keys complete and equal
+PASS All external anchors safe
+PASS No external runtime scripts or styles
+PASS All local assets exist
+PASS All images have localized alt keys
+PASS No HTML injection API in controller
+PASS No forms or password fields
+PASS Source bytes below 1.5 MB
+PASS Common credential patterns in shipped text
+Source byte sum: 261550 bytes (not network transfer).
+Credential pattern matches: 0; a negative pattern scan is not a complete security audit.
+src/.gitkeep SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+src/index.html SHA256 647b46196098f76dc466910f19a92aca2411745e6bdea1f388b4e96d6a6f422b
+src/css/style.css SHA256 12e959f5c8bd7888ca6ec0288cea6275881f0a5712e462928a069d96d45cc30c
+src/js/main.js SHA256 2cd9742c301107e3dbdb55f1480d6b41f6c0225972143bd7797aa90281bbb86d
+src/js/translations.js SHA256 035c484029dc8e04fb9981e805f27f1fa5f4d76d68e69890ecc9ce46618b3625
+src/assets/images/about.webp SHA256 ec0a1d0244f5e17d3f6ec443e0ee89b87977c8db6dea18b5f6edd766758e0a0e
+src/assets/images/activities.webp SHA256 689d33f589288a7d4f75acdbc1421f53bba477326f7c08582e36df86c7aaaf5b
+src/assets/images/portrait.webp SHA256 264048720fc307902a756d8a10d55208054876a0a6df28c021adce3f2e0f55ea

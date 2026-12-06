@@ -1,4 +1,10 @@
-URL: https://
+URL: https://aidana-portfolio.infinityfree.me/
 Commit: v1.0
-Test credentials: see submission form / not required
+Final SHA: obtain with git rev-parse v1.0 after the final tag.
+Test credentials: not required
 Known limitations:
+- Updated CSS and localized image alternatives passed offline Chromium checks; hosted re-verification is required before tagging.
+- InfinityFree redirect observed; cause of hosted Best Practices score reduction not isolated.
+- Full repository history and linked-project security audit, exact initial network transfer, broader browser coverage and full accessibility conformance remain outside the verified scope.
+- Original exact full generation prompt not independently recovered; Gemini planning and implementation reviews are retrospective.
+- Teacher feedback not documented; no approval claimed.
