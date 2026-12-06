@@ -2,8 +2,18 @@
 
 ## Context given to the agent
 
+Approved requirements, privacy scope, design sources, visual references, original HTML/CSS/JS architecture, four implementation iterations, browser screenshots, test observations and the supplied terminal output. ChatGPT assisted with design, implementation, debugging, review and documentation; student performed browser checks, selected content and deployed the site.
+
 ## Review findings
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 |  |  |  |  |
+| R-01 | Use static HTML/CSS/JS with separate translation dictionaries | Accepted | Matches architecture and avoids runtime framework dependencies | `145d84e`, `src/js/translations.js`, TC-11 |
+| R-02 | Use optional guarded localStorage and English fallback | Accepted | Language preference is optional and failure should not block content | `src/js/main.js`, TC-16–17 |
+| R-03 | Use safe new-tab GitHub links | Accepted | Keeps portfolio available and isolates external navigation | `145d84e`, `src/index.html`, TC-21 |
+| R-04 | Include Author actor and content maintenance in initial public use-case diagram | Corrected | Source editing occurs outside the static visitor interface; revised diagram has ten visitor use cases | `2c92a8a`, `docs/diagrams/use-case.puml`, before/after evidence |
+| R-05 | Retain monogram placeholder instead of photographs in the initial implementation | Rejected for final version | Student requested original selected photographs and retained the V3 visual style; V4 displays them | `145d84e`, `docs/evidence/implementation-v3/screenshot-01.png`, `docs/evidence/desktop/v4-hero-en.png` |
+
+## Human verification
+
+The student reviewed diagrams, selected the final appearance and content, manually tested language and navigation, corrected link behavior, ran Lighthouse and deployed the website. Review findings are grounded in those actions; the simulated storage test was executed by AI in Node, not by the student in Chrome. Full conversation evidence belongs in `ai/exchange-*.md`; this table is not a substitute for exact prompts and complete responses.

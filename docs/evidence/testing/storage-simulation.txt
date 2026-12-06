@@ -1,0 +1,3 @@
+PASS: simulated blocked read and write; English fallback and all three language metadata updates. Node VM, mock DOM; not a browser test.
+ru missing: [] extra: []
+kk missing: [] extra: []

@@ -1,18 +1,18 @@
 # Supervision checkpoints
 
-Status as of 5 December 2026: no teacher checkpoint evidence has been supplied. The entries below are planned, not completed. Update with actual date, feedback, changes and evidence only.
+As of 2026-12-06, no teacher supervision feedback has been supplied. The following records distinguish completed student work from unverified teacher checkpoints. No teacher approval is claimed.
 
 ## 01 Requirements
-Pending. Planned review: audience, scope, privacy, stories and backlog. Changes after supervision: not yet recorded.
+Student baseline committed `3acf9a6`; teacher checkpoint pending/unverified.
 
 ## 02 Design
-Pending. Planned review: sitemap, wireframes, UML and language architecture. Changes after supervision: not yet recorded.
+Student rendered and corrected UML and reviewed wireframes; `2c92a8a`, `a543dc3`; teacher checkpoint pending/unverified.
 
 ## 03 Prototype
-Pending. Planned review: initial version, repository and risks. Changes after supervision: not yet recorded.
+Four implementation iterations, final V4 approved by student and committed `145d84e`; teacher checkpoint pending/unverified.
 
 ## 04 Quality
-Pending. Planned review: test evidence, defects, agentic review and corrections. Changes after supervision: not yet recorded.
+Student manual checks, local/hosted Lighthouse and independent feedback on 2026-12-06; teacher checkpoint pending/unverified.
 
 ## 05 Launch
-Pending. Planned review: HTTPS site, final evidence, reflection and demonstration. Changes after supervision: not yet recorded.
+InfinityFree site deployed and checked on 2026-12-06; final release and teacher checkpoint pending/unverified.
